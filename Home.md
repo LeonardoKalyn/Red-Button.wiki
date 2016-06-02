@@ -1,3 +1,4 @@
+![redButton_icone](./Logo/icon name left.gif)
 # Bem vindo ao Red-Button wiki!
 
 O repositório está organizado da seguinte forma:
