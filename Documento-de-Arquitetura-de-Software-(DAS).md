@@ -30,7 +30,7 @@ Mesmo não possuindo uma definição consensual, a arquitetura de software de um
 
 Este Documento de Arquitetura de Software se aplica ao aplicativo “RedButton”, um aplicativo para dispositivos Android. Este projeto se refere à disciplina “Prática em Engenharia de Software” do curso de Engenharia de Software da Universidade Federal de Goiás.
 
-### 1.3 Definições, Acrônimos e Abreviações
+### 1.3 Definições Acrônimos e Abreviações
 
 **API** - Application Programming Interface;
 
