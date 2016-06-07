@@ -13,8 +13,7 @@ A ordem de realização das avaliações segue a ordem da tabela. Com exceção 
 | Tipo                   | Nome                | Responsável           |Aplicação             | Verifica/Valida          |
 | :--------------------: |:-------------------:|:---------------------:|:--------------------:|:------------------------:|
 | Teste de Funcionalidade | de Sistema | Cliente ou representante | Fluxos de Caso de Uso | Verifica execução dos casos de uso do ponto de vista do usuário|
-| Teste Suplementar | de Segurança | Testador | Fluxo de Caso de Uso relacionado ao Login | 
-Integridade; Autenticação; Confidencialidade; Disponibilidade |
+| Teste Suplementar | de Segurança | Testador | Fluxo de Caso de Uso relacionado ao Login | Integridade; Autenticação; Confidencialidade; Disponibilidade |
 
 
 
