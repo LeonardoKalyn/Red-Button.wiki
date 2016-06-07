@@ -89,4 +89,4 @@ Este documento apresenta a arquitetura como uma série de visões: visão de cas
 
 ## 3. As descrições detalhadas dos casos de uso do sistema estão presentes no arquivo de requisitos. A seguir, na Figura 1, representamos o diagrama dos casos de uso da aplicação: 
 
-![https://raw.githubusercontent.com/LeonardoKalyn/Red-Button/master/Recursos/Diagramas/Diagrama%20de%20Caso%20de%20Uso.png](Diagrama de Casos de Uso)
+![Diagrama](https://raw.githubusercontent.com/LeonardoKalyn/Red-Button/master/Recursos/Diagramas/Diagrama%20de%20Caso%20de%20Uso.png)
