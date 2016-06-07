@@ -33,15 +33,25 @@ Este Documento de Arquitetura de Software se aplica ao aplicativo “RedButton�
 ### 1.3 Definições, Acrônimos e Abreviações
 
 **API** - Application Programming Interface;
+
 **App** - Aplicativo;
+
 **Widget** - Componente de uma interface gráfica exterior ao app;
+
 **US** - Unidade de Saúde;
+
 **USs** - Unidades de Saúde;
+
 **SAMU** - Serviço de Atendimento Móvel de Urgência;
+
 **MVC** - Model View Controller;
+
 **Node.js** - Node.js é uma multi-plataforma um ambiente de execução de código aberto para desenvolvimento de aplicações Web do lado do servidor. Aplicativos Node.js são escritos em JavaScript e podem ser executados dentro do tempo de execução dentro de sistemas OS X, Microsoft Windows, Linux , FreeBSD, NonStop , IBM AIX, IBM System ze IBM i. Node.js fornece uma arquitetura orientada a eventos e uma API de E / S sem bloqueio projetado para otimizar o throughput e escalabilidade de um aplicativo para web em tempo real. Ele usa o motor V8 JavaScript do Google para executar código , e uma grande porcentagem dos módulos básicos são escritos em JavaScript. Node.js contém uma biblioteca embutida para permitir aplicativos agirem como um servidor web sem servidores como o Apache HTTP Server, Nginx ou IIS.
+
 **Express** - Express é um framework de aplicações web escrita em Node.js que fornece um conjunto robusto de recursos para web e aplicações móveis.
+
 **Mongoose** - Mongoose é um framework schema-based para modelagem de dados no Node.js para MongoDB. Ele oferece um conjunto completo de operações CRUD e até mesmo validações que permitem tornar o NOSQL minimamente relacional.
+
 **MongoDB** – SGBD que utiliza uma linguagem própria NoSQL;
 
 ### 1.4 Referências
