@@ -83,3 +83,10 @@ Tópico 8 **(Visão de Implementação)**: descrição do diagrama de componente
 
 Tópico 9 **(Referências Bibliográficas)**: links e demais referências externas que contribuíram para a elaboração deste documento.
 
+## 2. Representação da Arquitetura
+
+Este documento apresenta a arquitetura como uma série de visões: visão de casos de uso, visão lógica, visão de processos, visão de implantação e visão de implementação. Essas visões são apresentadas como modelos e utilizam a Linguagem Unificada de Modelagem (UML).
+
+## 3. As descrições detalhadas dos casos de uso do sistema estão presentes no arquivo de requisitos. A seguir, na Figura 1, representamos o diagrama dos casos de uso da aplicação: 
+
+![https://raw.githubusercontent.com/LeonardoKalyn/Red-Button/master/Recursos/Diagramas/Diagrama%20de%20Caso%20de%20Uso.png](Diagrama de Casos de Uso)
