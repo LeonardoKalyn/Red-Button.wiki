@@ -47,4 +47,5 @@ Este Documento de Arquitetura de Software se aplica ao aplicativo “RedButton�
 ### 1.4 Referências
 
 [Localization Android API](https://developers.google.com/maps/documentation/android-api/?hl=pt-br)
+
 [Sensores (acelerômetro, giroscópio)](https://developer.android.com/guide/topics/sensors/sensors_motion.html)
