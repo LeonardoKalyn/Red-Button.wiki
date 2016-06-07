@@ -118,3 +118,43 @@ A visão geral do RedButton é composta por 3 pacotes:
 As classes que serão implementadas no protótipo estão representadas na figura 4, onde as setas indicam as direções dos fluxos de comunicação entre as classes, mostrando como o sistema irá funcionar.
 
 A arquitetura MVC divide o projeto em 3 camadas, a View será o conjunto de interfaces (telas) que serão vistas pelos usuários comuns e pelos usuários administradores, ela se comunica com a Controller, que receberá dados da View e irá executar funções de negócios e comunicação com o repositório de dados. A Model (repositório de dados) irá persistir todas as informações que o aplicativo pretende salvar, além de existirem métodos de consulta, remoção, atualização e inserção.
+
+![Diagrama de classe](http)
+
+## 5. Visão de Processos
+
+O sistema é gerenciado por meio de processos, esses processos podem ser divididos com base na sua capacidade de influência para o sistema como um todo, podendo ser classificados em dois tipos:
+
+**Processos leves**: São processos de baixa importância dentro do sistema, tais como threads de baixa prioridade criadas para processamento paralelo.
+
+**Processos pesados**: São processos de alto impacto dentro do sistema como um todo, em que o mau gerenciamento pode comprometer outras áreas do sistema ,tais como threads criadas para a interação com o usuário.
+
+### 5.1 Diagrama de Atividades
+
+![Diagrama de atividades](http)
+
+## 6. Visão de Implementação
+
+### 6.1 Visão Geral
+
+Seguindo o padrão arquitetural MVC ,o sistema pode ser dividido em 3 camadas : Model, view, controller. Nessas camadas são separados as classes do código com base em sua influência no sistema. As classes da camada view são responsáveis apenas pelo front-end do sistema. As classes da camada model são as classes atômicas e as classes compostas essenciais para construção do sistema. As classes da camada controller são responsáveis pela construção do back-end do sistema.
+
+### 6.2 Diagrama de Componentes
+
+### 6.3 Padrões Arquiteturais
+
+### 6.3.1 Camadas MVC
+
+O padrão arquitetural Model-View-Controller (MVC) é uma forma de quebrar uma aplicação, ou até mesmo um pedaço da interface de uma aplicação, em três partes: o modelo, a visão e o controlador. O MVC inicialmente foi desenvolvido no intuito de mapear o método tradicional de entrada, processamento, e saída que os diversos programas. No padrão MVC, se tem o mapeamento de cada uma dessas três partes para o padrão MVC:
+
+**Model (Modelo)**: Tem acesso a toda e qualquer informação sendo essa vinda de um
+banco de dados; O Mongoose Models é o selecionado para a implementação da interface com o banco de dados. Já a modelagem de dados consiste em models criados com o mongoose a partir de schemas que atuam como entidades e DAOs ao mesmo tempo. A estruturação dos arquivos para o projeto mobile que consistirão do Model estarão dentro da pasta app>java>model. Dentro desta pasta, conterão as classes responsáveis por realizar a comunicação com o banco de dados.
+
+**View (Visão)**: É responsável por tudo que o usuário final visualiza, toda a interface,
+informação, não importando sua fonte de origem, é exibida graças a camada de visão;Implementa a parte de apresentação do aplicativo para o usuário e também funciona como meio de entrada dos dados do usuário (dados digitados pelo usuário).
+
+**Controller (Controlador)**: É responsável por controlar todo o fluxo de informação.
+Implementa o recebimento e resposta das requisições HTTP por routes e controllers, orquestra (converte/manipula/traduz) os dados nos sentidos top/down e bottom/up e estabelece comunicação com os componentes de Modelo através de comunicação com a camada de visão.
+
+
+O sistema Android não requer qualquer modelo: a escolha da arquitetura e a qualidade da aplicação dependem muito da experiência do desenvolvedor. Soluções heterogêneas desaceleram o desenvolvedor, enquanto o padrão de design conhecido não só poderia aumentar o tempo de desenvolvimento, mas melhorar a capacidade de manutenção, extensibilidade e o desempenho da aplicação. Nessa adaptação do MVC toda a View é representado por XML, arquivos estes que estão presentes na **pasta app>res>layout**. Já as Controllers estão localizadas na **pasta app>java>com.example.RedButton**, e a Model na **pasta Model**.
