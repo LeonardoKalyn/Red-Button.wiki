@@ -6,12 +6,22 @@ RedButton
 * 1. [Introdução](#1-introdução)
     * 1.1 [Finalidade](#11-finalidade)
     * 1.2 [Escopo](#12-escopo)
-    * 1.3 [Definições, Acrônimos e Abreviações](#14-definições-acrônimos-e-abreviações)
-    * 1.4 [Referências](#15-referências)
-    * 1.5 [Visão Geral](#13-visão-geral)
+    * 1.3 [Definições, Acrônimos e Abreviações](#13-definições-acrônimos-e-abreviações)
+    * 1.4 [Referências](#14-referências)
+    * 1.5 [Visão Geral](#15-visão-geral)
 * 2. [Representação da Arquitetura](#2-representação-da-arquitetura)
 * 3. [Visão de Casos de Uso](#3-visão-de-casos-de-uso)
-    * 3.1 [Detalhamento dos Casos de Uso](#31-detalhamento-dos-casos-de-uso)
+* 4. [Visão Lógica](#4-visão-lógica)
+    * 4.1 [Visão Geral](#41-visão-geral)
+    * 4.2 [Diagrama de Classes](#42-diagrama-de-classes)
+* 5. [Visão de Processos](#5-visão-de-processos)
+    * 5.1 [Diagrama de Atividades](#51-diagrama-de-atividades)
+* 6. [Visão de Implementação](#6-visão-de-implementação)
+    * 6.1 [Visão Geral](#61-visão-geral)
+    * 6.2 [Diagrama de Componentes](#62-diagrama-de-componentes)
+    * 6.3 [Padrões Arquiteturais](#63-padrões-arquiteturais)
+        * 6.3.1 [Camadas MVC](#631-camadas-mvc)
+* 7. [Referências Bibliográficas](#6-referências-bibliográficas)
 
 Documento de Arquitetura de Software
 ------------------------------------
@@ -69,19 +79,15 @@ Tópico 1 **(Introdução)**: apresentação do objetivo, escopo e visão geral 
 
 Tópico 2 **(Representação da Arquitetura)**: informações sobre a arquitetura da aplicação e sua abrangência;
 
-Tópico 3 **(Metas e Restrições da Arquitetura)**: descrição de metas e restrições da aplicação;
+Tópico 3 **(Visão de Casos de Uso)**:  descrição do diagrama de casos de uso;
 
-Tópico 4 **(Visão de Casos de Uso)**:  descrição do diagrama de casos de uso;
+Tópico 4 **(Visão Lógica)**: descrição do diagrama de classes;
 
-Tópico 5 **(Visão Lógica)**: descrição do diagrama de classes ;
+Tópico 5 **(Visão de Processos)**: descrição do diagrama de atividades;
 
-Tópico 6 **(Visão de Processos)**: descrição do diagrama de atividades;
+Tópico 6 **(Visão de Implementação)**: descrição do diagrama de componentes e padrões arquiteturais;
 
-Tópico 7 **(Visão de Implantação)**: descrição do diagrama de implantação, mostrando aspectos sobre a estrutura em termos de tempo de execução;
-
-Tópico 8 **(Visão de Implementação)**: descrição do diagrama de componentes e padrões arquiteturais;
-
-Tópico 9 **(Referências Bibliográficas)**: links e demais referências externas que contribuíram para a elaboração deste documento.
+Tópico 7 **(Referências Bibliográficas)**: links e demais referências externas que contribuíram para a elaboração deste documento.
 
 ## 2. Representação da Arquitetura
 
