@@ -98,3 +98,23 @@ Este documento apresenta a arquitetura como uma série de visões: visão de cas
 As descrições detalhadas dos casos de uso do sistema estão presentes no arquivo de requisitos. A seguir, na Figura 1, representamos o diagrama dos casos de uso da aplicação: 
 
 ![Diagrama](https://raw.githubusercontent.com/LeonardoKalyn/Red-Button/master/Recursos/Diagramas/Diagrama%20de%20Caso%20de%20Uso.png)
+
+## 4. Visão Lógica
+
+Descreve as classes mais importantes, sua organização em pacotes e subsistemas de serviço, e a organização desses subsistemas em camadas.
+
+### 4.1 Visão Geral
+
+A visão geral do RedButton é composta por 3 pacotes:
+
+**View**: Este não esta preocupado em como a informação foi obtida ou onde ela foi obtida, apenas exibe a informação ao usuário.
+
+**Controller**: Este determina o fluxo de apresentação servindo como uma camada intermediária, ou seja, o intercessor entre o View e o Model.
+
+**Model**: Este é responsável por tudo o que a aplicação irá fazer. Modelando os dados e o comportamento do sistema, bem como preocupa com o armazenamento, manipulação e geração de dados, sendo um encapsulador de dados e de comportamento independente da apresentação (view). 
+
+### 4.2 Diagrama de Classes
+
+As classes que serão implementadas no protótipo estão representadas na figura 4, onde as setas indicam as direções dos fluxos de comunicação entre as classes, mostrando como o sistema irá funcionar.
+
+A arquitetura MVC divide o projeto em 3 camadas, a View será o conjunto de interfaces (telas) que serão vistas pelos usuários comuns e pelos usuários administradores, ela se comunica com a Controller, que receberá dados da View e irá executar funções de negócios e comunicação com o repositório de dados. A Model (repositório de dados) irá persistir todas as informações que o aplicativo pretende salvar, além de existirem métodos de consulta, remoção, atualização e inserção.
