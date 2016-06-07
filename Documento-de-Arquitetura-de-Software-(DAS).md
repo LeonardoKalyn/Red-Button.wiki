@@ -59,3 +59,27 @@ Este Documento de Arquitetura de Software se aplica ao aplicativo “RedButton�
 [Localization Android API](https://developers.google.com/maps/documentation/android-api/?hl=pt-br)
 
 [Sensores (acelerômetro, giroscópio)](https://developer.android.com/guide/topics/sensors/sensors_motion.html)
+
+### 1.5 Visão Geral
+
+Após a definição da finalidade e escopo deste documento, abaixo vamos estar descrevendo a arquitetura escolhida que melhor soluciona os problemas e necessidade encontrados neste projeto. Assim vamos estar apresentando em 5 visões sendo elas casos de uso, lógica, processo, implantação e implementação.
+Acompanhe a estrutura deste documento, em tópicos:
+
+Tópico 1 **(Introdução)**: apresentação do objetivo, escopo e visão geral do projeto;
+
+Tópico 2 **(Representação da Arquitetura)**: informações sobre a arquitetura da aplicação e sua abrangência;
+
+Tópico 3 **(Metas e Restrições da Arquitetura)**: descrição de metas e restrições da aplicação;
+
+Tópico 4 **(Visão de Casos de Uso)**:  descrição do diagrama de casos de uso;
+
+Tópico 5 **(Visão Lógica)**: descrição do diagrama de classes ;
+
+Tópico 6 **(Visão de Processos)**: descrição do diagrama de atividades;
+
+Tópico 7 **(Visão de Implantação)**: descrição do diagrama de implantação, mostrando aspectos sobre a estrutura em termos de tempo de execução;
+
+Tópico 8 **(Visão de Implementação)**: descrição do diagrama de componentes e padrões arquiteturais;
+
+Tópico 9 **(Referências Bibliográficas)**: links e demais referências externas que contribuíram para a elaboração deste documento.
+
