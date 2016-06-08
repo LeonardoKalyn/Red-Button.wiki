@@ -1,4 +1,5 @@
-# Plano de Teste
+![redButton_icone](https://github.com/LeonardoKalyn/Red-Button/blob/master/Recursos/Logo/icon%2050x50.gif)Plano de Teste
+===========================
 
 ## Objetivo
 
