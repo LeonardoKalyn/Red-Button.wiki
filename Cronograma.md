@@ -18,4 +18,4 @@ O objetivo deste documento é especificar as atividades que serão executadas du
 | Prototipar Telas |  Breno Fernandes e Johnathan Gomes | | |
 | Definir Plano de Testes | Marjorie Celestino e Matheus Cardoso | 05/06/2016 | 20/06/2016 |
 | Construção do Módulo 1 | Leonardo Freitas e Igor Moura | 20/06/2016 | 28/06/2016 |
-| | | | |
+| Realização de Testes | Marjorie Celestino e Matheus Cardoso | 27/06/2016 | 28/06/2016 |
