@@ -21,7 +21,6 @@
     * 6.2 [Diagrama de Componentes](#62-diagrama-de-componentes)
     * 6.3 [Padrões Arquiteturais](#63-padrões-arquiteturais)
         * 6.3.1 [Camadas MVC](#631-camadas-mvc)
-* 7. [Referências Bibliográficas](#6-referências-bibliográficas)
 
 Documento de Arquitetura de Software
 ------------------------------------
@@ -160,5 +159,3 @@ Implementa o recebimento e resposta das requisições HTTP por routes e controll
 
 
 O sistema Android não requer qualquer modelo: a escolha da arquitetura e a qualidade da aplicação dependem muito da experiência do desenvolvedor. Soluções heterogêneas desaceleram o desenvolvedor, enquanto o padrão de design conhecido não só poderia aumentar o tempo de desenvolvimento, mas melhorar a capacidade de manutenção, extensibilidade e o desempenho da aplicação. Nessa adaptação do MVC toda a View é representado por XML, arquivos estes que estão presentes na **pasta app>res>layout**. Já as Controllers estão localizadas na **pasta app>java>com.example.RedButton**, e a Model na **pasta Model**.
-
-## 7. Referências Bibliográficas
