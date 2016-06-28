@@ -141,6 +141,8 @@ Seguindo o padrão arquitetural MVC ,o sistema pode ser dividido em 3 camadas : 
 
 ### 6.2 Diagrama de Componentes
 
+![Diagrama de componetes](https://raw.githubusercontent.com/LeonardoKalyn/Red-Button/f9a685ba2f9dc5e2952ed704196545974cac8a9a/Recursos/Diagramas/Diagrama%20de%20Componentes%20-%20RedButton.png)
+
 ### 6.3 Padrões Arquiteturais
 
 ### 6.3.1 Camadas MVC
