@@ -119,7 +119,7 @@ As classes que serão implementadas no protótipo estão representadas na figura
 
 A arquitetura MVC divide o projeto em 3 camadas, a View será o conjunto de interfaces (telas) que serão vistas pelos usuários comuns e pelos usuários administradores, ela se comunica com a Controller, que receberá dados da View e irá executar funções de negócios e comunicação com o repositório de dados. A Model (repositório de dados) irá persistir todas as informações que o aplicativo pretende salvar, além de existirem métodos de consulta, remoção, atualização e inserção.
 
-![Diagrama de classe](http)
+![Diagrama de classe](https://raw.githubusercontent.com/LeonardoKalyn/Red-Button/f9a685ba2f9dc5e2952ed704196545974cac8a9a/Recursos/Diagramas/Diagrama%20de%20Classe%20-%20RedButton.png)
 
 ## 5. Visão de Processos
 
