@@ -6,4 +6,10 @@ Foram realizados os testes definidos no Plano de Testes sobre a principais funci
 * Adição de Contato de Emergência
 * Aviso de Emergência
 
-Foram testadas as versões Web e Android, visto que, durante os testes não foi observada nenhuma falha ou erro no funcionamento do sistema.
+Foram testadas as versões Web e Android, visto que, durante os testes foi observada algumas falhas ou erros no funcionamento do sistema na versão Web.
+
+As falhas encontradas foram:
+
+* A versão Web só abre no navegador Firefox, não abrindo no Chrome.
+* O botão branco inicial está fora de posição.
+* O botão de Emergência também está fora de posição ficando escondido.
