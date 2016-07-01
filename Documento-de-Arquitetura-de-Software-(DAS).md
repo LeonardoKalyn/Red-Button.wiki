@@ -130,7 +130,7 @@ O sistema é gerenciado por meio de processos, esses processos podem ser dividid
 
 ### 5.1 Diagrama de Atividades
 
-![Diagrama de atividades](http)
+![Diagrama de atividades](https://raw.githubusercontent.com/LeonardoKalyn/Red-Button/master/Recursos/Diagramas/Diagrama%20de%20atividades.png)
 
 ## 6. Visão de Implementação
 
