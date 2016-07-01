@@ -18,4 +18,4 @@ O Cronograma do Projeto será semiaberto e dinamicamente alterado. A data limite
 
 ##Equipe
 
-A equipe do projeto é atualmente formada por nove integrantes, e sua divisão de papéis e baseada na gama de conhecimentos de cada integrante. Os integrantes, seus contatos, papéis estão no documento Equipe.
+A equipe do projeto é atualmente formada por nove integrantes, e sua divisão de papéis e baseada na gama de conhecimentos de cada integrante. Os integrantes, seus contatos, papéis estão no [README](https://github.com/LeonardoKalyn/Red-Button/blob/master/README.md).
