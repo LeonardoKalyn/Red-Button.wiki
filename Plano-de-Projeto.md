@@ -15,8 +15,6 @@ O Ciclo de Vida para esse projeto será voltado para o desenvolvimento, e orient
 
 ##Cronograma
 O Cronograma do Projeto será semiaberto e dinamicamente alterado. A data limite do projeto é a data final da disciplina, e pode der negociada com o professor, entretanto objetiva-se concluir o projeto antes da data limite. As atividades, responsáveis e datas estão no [Cronograma](https://github.com/LeonardoKalyn/Red-Button/wiki/Cronograma).
-##Custos
-Os custos desse projeto serão abertos e, portanto, dinamicamente incrementados. Os custos serão divididos por atividade por membro, e serão documentados em horas de trabalho. A documentação será feita da seguinte forma: quando uma atividade é definida no cronograma, a equipe ou membro responsável irá estimar seu tempo de execução e guardá-la no documento Custos; após a execução cada membro da equipe irá salvar o gasto real no documento Custos.
 
 ##Equipe
 
