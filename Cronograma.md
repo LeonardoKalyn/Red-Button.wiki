@@ -10,7 +10,7 @@ O objetivo deste documento é especificar as atividades que serão executadas du
 | Atividade | Responsável | Data de Início | Previsão de Término |
 |-----------|-------------|----------------|---------------------|
 | Definir Plano de GPR | Leonardo Costa | 23/04/2016 | 30/04/2016 |
-| Definir Plano de GCO | Matheus Cardoso e Marjorie Celestino | 23/04/2016 | 07/06/2016 |
+| Definir Plano de GCO | Matheus Cardoso e Marjorie Celestino | 23/04/2016 | 26/04/2016 |
 | Elicitar e documentar requisitos | Breno Fernandes e Johnathan Gomes | 30/04/2016 | 05/05/2016 |
 | Aprovar Requisitos com Cliente e Equipe | Breno Fernandes e Johnathan Gomes | 05/05/2016 | 07/05/2016 |
 | Avaliar Viabilidade do Projeto | Leonardo Costa| 07/05/2016 | 07/05/2016 |
