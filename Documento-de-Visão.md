@@ -41,7 +41,7 @@ Segue na tabela abaixo informações sobre os membros da equipe do Projeto Red B
 | Leonardo Freitas dos Santos | Construção |
 | Igor Moura Brandão | Construção |
 
-##3Cronograma
+##Cronograma
 
 O objetivo deste documento é definir as atividades a serem realizadas durante o projeto, os responsáveis por cada atividade e o tempo previsto que será gasto para que a mesma seja completada. Visto que possíveis desvios do cronograma irão acarretar na atualização das datas e constar no relatório de monitoramento.
 
