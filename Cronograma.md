@@ -15,7 +15,7 @@ O objetivo deste documento é especificar as atividades que serão executadas du
 | Aprovar Requisitos com Cliente e Equipe | Breno Fernandes e Johnathan Gomes | 05/05/2016 | 07/05/2016 |
 | Avaliar Viabilidade do Projeto | Leonardo Costa| 07/05/2016 | 07/05/2016 |
 | Definir e documentar a arquitetura | Hiago Augusto e Rafael Canedo | 06/05/2016 | 15/06/2016 |
-| Prototipar Telas |  Breno Fernandes e Johnathan Gomes | | |
+| Prototipar Telas |  Breno Fernandes e Johnathan Gomes | 03/06/2016 | 09/06/2016 |
 | Definir Plano de Testes | Marjorie Celestino e Matheus Cardoso | 05/06/2016 | 20/06/2016 |
 | Construção do Aplicativo | Leonardo Freitas e Igor Moura | 20/06/2016 | 28/06/2016 |
 | Realização de Testes | Marjorie Celestino e Matheus Cardoso | 27/06/2016 | 28/06/2016 |
